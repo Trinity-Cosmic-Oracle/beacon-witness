@@ -1,0 +1,22 @@
+{
+  "schema": "trinity-beacon-public-witness-genesis/v1",
+  "contract_version": "cosmic-entropy-beacon/v1",
+  "repository": "Trinity-Cosmic-Oracle/beacon-witness",
+  "visibility": "public",
+  "cutover_at_utc": "2026-12-16T22:02:03Z",
+  "genesis_sequence": 79331,
+  "genesis_packet_hash": "9d40bab2c073886d502bbc7f548e6776ae15b81ab3168f8dc6b27ae4265d5b87",
+  "genesis_previous_packet_hash": "6ad19e7303abb65106fdf34fd92f52be19ea2c10418779709594a415cccdfaf8",
+  "genesis_published_at": "2026-12-16T22:02:01Z",
+  "key_id": "ed25519:35990a67d1f6e2a1",
+  "public_key": "iExKEdaKdT/WSQ0XHqp+KwBLdzEocJTyIq0sK/8L9Y8=",
+  "algorithm": "Ed25519",
+  "mainnet_launch_chapter": {
+    "baseline_sequence": 59478,
+    "baseline_packet_hash": "4ccdedf07bc6b337d7f0c7992c7bb1e4a05af8af16e9a7f3b9b35f15bdc3df91",
+    "started_at": "2026-12-03T03:08:34.187Z",
+    "note": "The Mainnet Launch Chapter counter starts at zero from lifetime sequence #59,478 as display metadata only. All signed lifetime sequences and historical packets remain intact and unaltered."
+  },
+  "prior_history_note": "Historical packets prior to this public witness cutover remain verifiable by sequence number at https://trinityoracle.dev/api/beacon/packet/{sequence}. Encrypted signing-key backups are never stored in this public repository.",
+  "zero_key_material_guarantee": true
+}
