@@ -1,14 +1,14 @@
 {
   "schema": "trinity-beacon-public-head/v1",
   "contract_version": "cosmic-entropy-beacon/v1",
-  "sequence": 99901,
-  "packet_hash": "fa1c52976bd0006df842ebad162285309f8a982864df0d52cf1a4d30a17ac1e0",
-  "previous_packet_hash": "d0b61889fbe1b4fe74c96be57249f8bd4118f9a4c689d3f9793d7791d0820d84",
-  "published_at": "2026-12-31T04:53:02Z",
+  "sequence": 99963,
+  "packet_hash": "798937803e39afd284c8aa6bfaa82d87ee3933ed9316d6eb533c30cf1e5c414b",
+  "previous_packet_hash": "3189ba9075482606ba5240b8bc3ce8094df86aadd07d29017872681aaea79df4",
+  "published_at": "2026-12-31T05:55:01Z",
   "key_id": "ed25519:35990a67d1f6e2a1",
   "public_key": "iExKEdaKdT/WSQ0XHqp+KwBLdzEocJTyIq0sK/8L9Y8=",
   "derivation_status": "READY",
-  "derivation_merkle_root": "6aac57b9b9a8f82b56bea9f806efc58ae4a36508410f9be4646911e641e88ff7",
+  "derivation_merkle_root": "4875b4581b32f08d3fbdebde1151e12d828e3408bff69b5935481f649d652315",
   "launch_chapter_baseline_sequence": 59478,
-  "witnessed_at_utc": "2026-12-31T04:53:04Z"
+  "witnessed_at_utc": "2026-12-31T05:55:06Z"
 }
